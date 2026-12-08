@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 8 8"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="sleep.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#000000"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="true"
+     inkscape:zoom="22.627417"
+     inkscape:cx="40.945902"
+     inkscape:cy="12.727922"
+     inkscape:window-width="1868"
+     inkscape:window-height="1020"
+     inkscape:window-x="8"
+     inkscape:window-y="48"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="false" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0.05,0,1 @ F,0,0,1,0,0.05,0,1 @ F,0,0,1,0,0.05,0,1 @ F,0,0,1,0,0.05,0,1 @ F,0,0,1,0,0.05,0,1 @ F,0,0,1,0,0.05,0,1"
+       radius="0.6"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,1,1,0,2.75,0,1 @ F,0,1,1,0,2.75,0,1 @ F,0,0,1,0,2.75,0,1 @ F,0,0,1,0,0,0,1"
+       radius="3"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <g
+     inkscape:label="圖層 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path1"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       d="m 1.8436147,1.9143222 c -1.12479429,1.1621639 -1.12481935,3.0090837 -7.52e-5,4.1712781 0.019245,0.019886 0.05094,0.051581 0.070783,0.070785 1.1621639,1.1247943 3.0090837,1.1248193 4.1712781,7.52e-5 0.019886,-0.019245 0.051577,-0.050944 0.070771,-0.070797 0.3424989,-0.3542794 0.5924641,-0.7874937 0.7277815,-1.2613171 0.00758,-0.02655 -0.00829,-0.04235 -0.035073,-0.035647 C 5.8441876,5.0401565 4.7802836,4.7551637 4.0356501,4.0350534 4.0158011,4.0158581 3.9841412,3.9841982 3.9649448,3.9643481 3.2448353,3.219714 2.9598433,2.1558098 3.211301,1.1509183 c 0.0067,-0.026786 -0.0091,-0.042652 -0.035651,-0.03507 -0.4738232,0.1353181 -0.9070371,0.3852838 -1.2613161,0.7277832 -0.019852,0.019192 -0.051515,0.050848 -0.070719,0.07069 z" />
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 8 8"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="power.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#000000"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="true"
+     inkscape:zoom="4"
+     inkscape:cx="36.375"
+     inkscape:cy="28.25"
+     inkscape:window-width="1868"
+     inkscape:window-height="1020"
+     inkscape:window-x="8"
+     inkscape:window-y="48"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g3"
+     showguides="false" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,1,1,0,2.75,0,1 @ F,0,1,1,0,2.75,0,1 @ F,0,0,1,0,2.75,0,1 @ F,0,0,1,0,0,0,1"
+       radius="3"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <g
+     inkscape:label="圖層 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g3"
+       transform="translate(1,1.0011079)">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;fill:#ffffff;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="M 3,0 A 0.25,0.25 0 0 0 2.75,0.25 0.25,0.25 0 0 0 3,0.5 C 4.383673,0.5 5.5,1.616327 5.5,3 5.5,4.383673 4.383673,5.5 3,5.5 1.616327,5.5 0.5,4.383673 0.5,3 A 0.25,0.25 0 0 0 0.25,2.75 0.25,0.25 0 0 0 0,3 C 0,4.6538931 1.3461069,6 3,6 4.6538931,6 6,4.6538931 6,3 6,1.3461069 4.6538931,0 3,0 Z"
+         id="path2"
+         transform="rotate(45,3,3)" />
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;fill:#ffffff;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="M 3,0 A 0.25,0.25 0 0 0 2.75,0.25 V 3 A 0.25,0.25 0 0 0 3,3.25 0.25,0.25 0 0 0 3.25,3 V 0.25 A 0.25,0.25 0 0 0 3,0 Z"
+         id="path4" />
+    </g>
+  </g>
+</svg>
