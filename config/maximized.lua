@@ -22,10 +22,13 @@ client.connect_signal("manage", function(c)
     end
 end)
 
-screen.connect_signal("property::geometry", function(s)
+local function inset_screen(s)
     gears.timer.delayed_call(function()
         for _, c in ipairs(s.clients) do
             inset_maximized(c)
         end
     end)
-end)
+end
+
+screen.connect_signal("property::geometry", inset_screen)
+screen.connect_signal("property::workarea", inset_screen)
