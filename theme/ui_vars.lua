@@ -1,11 +1,11 @@
 local xresources = require("beautiful.xresources")
 local dpi = xresources.apply_dpi
 
-local font = "Chiron Hei HK, CaskaydiaCove Nerd Font Mono 10"
+local font = "ZevHei, CaskaydiaCove Nerd Font Mono 10"
 
 local M = {
     font = font,
-    narrow_font = "PT Sans Narrow, " .. font,
+    narrow_font = "PT Sans Narrow, " .. font .. " @wdth=75",
     icon_font = "CaskaydiaCove Nerd Font 10",
 
     bar_height = dpi(30),
