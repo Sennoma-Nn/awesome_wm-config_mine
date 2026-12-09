@@ -1,6 +1,7 @@
 local beautiful = require("beautiful")
 local gears = require("gears")
 local gfs = require("gears.filesystem")
+local naughty = require("naughty")
 local theme_assets = require("beautiful.theme_assets")
 
 local vars = require("config.variables")
@@ -38,6 +39,7 @@ beautiful.notification_bg = colors.notification_bg
 beautiful.notification_fg = colors.notification_fg
 beautiful.notification_border_color = colors.notification_border
 beautiful.notification_border_width = ui.notification_border_width
+naughty.config.defaults.border_width = ui.notification_border_width
 beautiful.notification_shape = function(cr, width, height)
     gears.shape.rounded_rect(cr, width, height, ui.corner_radius)
 end
