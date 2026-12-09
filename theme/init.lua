@@ -66,7 +66,9 @@ beautiful.tasklist_bg_minimize = colors.bg_normal
 beautiful.tasklist_fg_minimize = colors.fg_minimize
 
 beautiful.font = ui.font
+beautiful.narrow_font = ui.narrow_font
 beautiful.title_font = ui.font
+beautiful.tasklist_font = ui.narrow_font
 beautiful.icon_font = ui.icon_font
 beautiful.wibar_height = ui.bar_height
 beautiful.useless_gap = ui.gaps

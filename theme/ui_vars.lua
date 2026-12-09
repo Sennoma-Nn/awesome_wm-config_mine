@@ -1,8 +1,11 @@
 local xresources = require("beautiful.xresources")
 local dpi = xresources.apply_dpi
 
-return {
-    font = "Chiron Hei HK, CaskaydiaCove Nerd Font Mono 10",
+local font = "Chiron Hei HK, CaskaydiaCove Nerd Font Mono 10"
+
+local M = {
+    font = font,
+    narrow_font = "PT Sans Narrow, " .. font,
     icon_font = "CaskaydiaCove Nerd Font 10",
 
     bar_height = dpi(30),
@@ -15,3 +18,5 @@ return {
     systray_icon_spacing = dpi(8),
     animation_duration = 0.1,
 }
+
+return M
