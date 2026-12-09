@@ -25,7 +25,12 @@ beautiful.border_normal = colors.border_normal
 beautiful.border_focus = colors.border_focus
 beautiful.border_marked = colors.border_marked
 beautiful.snap_bg = colors.snap_border
-beautiful.snap_border_width = 2
+beautiful.snap_border_width = ui.border_width < 2 and 2 or ui.border_width
+beautiful.snap_shape = function(cr, width, height)
+    local line_width = beautiful.xresources.apply_dpi(beautiful.snap_border_width)
+    cr:translate(line_width / 2, line_width / 2)
+    gears.shape.rounded_rect(cr, width - line_width, height - line_width, ui.corner_radius)
+end
 beautiful.bg_systray = colors.bg_dark
 beautiful.exit_screen_bg = colors.exit_screen_bg
 
