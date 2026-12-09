@@ -5,6 +5,7 @@ local beautiful = require("beautiful")
 local volume = require("config.volume")
 local glyph_widget = require("widgets.glyph")
 local shape = require("widgets.shape")
+local command = require("config.command")
 
 local dpi = beautiful.xresources.apply_dpi
 
@@ -42,7 +43,7 @@ button:buttons(gears.table.join(
 local function apply_volume(stdout)
     local level = tonumber(stdout:match("(%d+)%%")) or 0
 
-    awful.spawn.easy_async({ "pactl", "get-sink-mute", "@DEFAULT_SINK@" }, function(mute_stdout)
+    command.easy_async({ "pactl", "get-sink-mute", "@DEFAULT_SINK@" }, function(mute_stdout)
         local muted = mute_stdout:match("Mute:%s*yes") ~= nil
 
         local icon
@@ -65,12 +66,12 @@ local function apply_volume(stdout)
 end
 
 local function refresh()
-    awful.spawn.easy_async({ "pactl", "get-sink-volume", "@DEFAULT_SINK@" }, apply_volume)
+    command.easy_async({ "pactl", "get-sink-volume", "@DEFAULT_SINK@" }, apply_volume)
 end
 
 awesome.connect_signal("volume_change", refresh)
 
-awful.widget.watch({ "pactl", "get-sink-volume", "@DEFAULT_SINK@" }, 2, function(_, stdout)
+command.watch({ "pactl", "get-sink-volume", "@DEFAULT_SINK@" }, 2, function(_, stdout)
     apply_volume(stdout)
 end, button)
 

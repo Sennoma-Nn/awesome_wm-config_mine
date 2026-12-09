@@ -1,4 +1,4 @@
-local awful = require("awful")
+local command = require("config.command")
 
 local M = {}
 local busy = false
@@ -13,12 +13,12 @@ local function flush()
     local delta = pending
     pending = 0
 
-    awful.spawn.easy_async({ "pactl", "get-sink-volume", "@DEFAULT_SINK@" }, function(stdout)
+    command.easy_async({ "pactl", "get-sink-volume", "@DEFAULT_SINK@" }, function(stdout)
         local level = tonumber(stdout:match("(%d+)%%")) or 0
         local target = math.max(0, math.min(100, level + delta))
         local raw = math.ceil(target * 65536 / 100)
 
-        awful.spawn.easy_async({ "pactl", "set-sink-volume", "@DEFAULT_SINK@", tostring(raw) }, function()
+        command.easy_async({ "pactl", "set-sink-volume", "@DEFAULT_SINK@", tostring(raw) }, function()
             busy = false
             awesome.emit_signal("volume_change")
             flush()

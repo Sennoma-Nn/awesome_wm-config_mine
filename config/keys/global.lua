@@ -6,6 +6,7 @@ require("awful.hotkeys_popup.keys")
 local vars = require("config.variables")
 local helpers = require("config.keys.helpers")
 local volume = require("config.volume")
+local command = require("config.command")
 
 local meta_key = helpers.meta_key
 local alt_key = helpers.alt_key
@@ -89,7 +90,7 @@ keys = gears.table.join(
         volume.adjust(-10)
     end, { description = "volume down", group = "media" }),
     awful.key({}, "XF86AudioMute", function()
-        awful.spawn("pactl set-sink-mute @DEFAULT_SINK@ toggle")
+        command.spawn({ "pactl", "set-sink-mute", "@DEFAULT_SINK@", "toggle" })
         awesome.emit_signal("volume_change")
     end, { description = "toggle mute", group = "media" }),
     awful.key({ meta_key }, "Prior", function()
@@ -99,15 +100,15 @@ keys = gears.table.join(
         volume.adjust(-10)
     end, { description = "volume down", group = "media" }),
     awful.key({ meta_key, "Shift" }, "m", function()
-        awful.spawn("pactl set-sink-mute @DEFAULT_SINK@ toggle")
+        command.spawn({ "pactl", "set-sink-mute", "@DEFAULT_SINK@", "toggle" })
         awesome.emit_signal("volume_change")
     end, { description = "toggle mute", group = "media" }),
 
     awful.key({}, "XF86MonBrightnessUp", function()
-        awful.spawn("xbacklight -inc 10")
+        command.spawn({ "xbacklight", "-inc", "10" })
     end, { description = "brightness up", group = "media" }),
     awful.key({}, "XF86MonBrightnessDown", function()
-        awful.spawn("xbacklight -dec 10")
+        command.spawn({ "xbacklight", "-dec", "10" })
     end, { description = "brightness down", group = "media" })
 )
 for _, d in ipairs(helpers.directions) do
