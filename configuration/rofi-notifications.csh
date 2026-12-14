@@ -1,4 +1,4 @@
-#!/bin/tcsh -f
+#!/usr/bin/env -S tcsh -f
 
 unset cdpath
 set script_dir = `dirname "$0"`
